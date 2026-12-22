@@ -1,0 +1,17 @@
+{
+  "WI38_discovery_effects_v1.csv": {
+    "sha256": "4692ebcfb62d87d44be7c8446765a6c60128a5d74b0a578d0e93de41179d317d"
+  },
+  "IMR90_validation_effects_v1.csv": {
+    "sha256": "06725bd9270abb753da97e892c5e6a26307d8813c4e815a4886cd26e8b8c8b64"
+  },
+  "IMR90_alternative_proteomics_v1.csv": {
+    "sha256": "32107f3de2ac9274715f85c483a99c6d4844ec3b9f4c1e051e6e51ab490eb9c0"
+  },
+  "analysis_gene_membership_v1.csv": {
+    "sha256": "32ad2e2d1a83213b7107ca24eefb613484bace88b068552bfb62728cd6e87cdd"
+  },
+  "reactome_pathway_gene_membership_v1.csv": {
+    "sha256": "403649529451a6d4553e1bdbf3f68254aab32f486367de4493584413e9d334bd"
+  }
+}

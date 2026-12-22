@@ -1,0 +1,24 @@
+# Restricted and locally obtained input data
+/local_inputs/
+/data/
+/feasibility_cache/
+
+# Local research and career materials
+/private/
+/career_deliverables_v1/
+
+# Local environments and generated cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Credentials and machine configuration
+.env
+.env.*
+*.key
+*.pem
+
+# Local verification outputs
+/metadata/local_verification_report.json

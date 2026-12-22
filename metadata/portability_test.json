@@ -1,0 +1,28 @@
+{
+  "tested_at": "2026-12-22T15:16:38.452900+03:30",
+  "public_notebook_execution": "PASS",
+  "missing_input_behavior": "PASS",
+  "private_processed_data_verification": "PASS",
+  "principal_metrics_verified": 14,
+  "metrics": {
+    "primary_genes": 2744,
+    "initial_discordant_candidates": 145,
+    "exact_standard_discordant_retention": 0,
+    "exact_standard_concordant_retention": 14,
+    "standard_directional_retention": 63,
+    "alternative_available": 137,
+    "alternative_directional_retention": 72,
+    "both_protocols_directional_retention": 52,
+    "small_effect_20pct_subset": 18,
+    "alternative_exact_retention": 4,
+    "alternative_published_evidence": 2,
+    "all_protocols_published_evidence": 0,
+    "raw_pathway_reversals": 6,
+    "centered_pathway_reversals": 0
+  },
+  "exact_inputs_verified": 5,
+  "separate_python_process": true,
+  "fresh_environment_reproduction": false,
+  "full_source_to_results_reproduction": false,
+  "restricted_inputs_in_public_repo": false
+}

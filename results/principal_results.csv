@@ -1,0 +1,15 @@
+metric,value,denominator,description,evidence_type
+primary_genes,2744,,Primary shared analytical universe,REGISTERED_PROJECT_RESULT
+initial_discordant_candidates,145,,WI-38 discordant candidates at the locked cutoff,REGISTERED_PROJECT_RESULT
+exact_standard_discordant_retention,0,145,Primary exact-class retention in standard IMR90,LOCKED_PRIMARY_DESCRIPTIVE
+exact_standard_concordant_retention,14,1157,Exact-class retention among concordant genes,REGISTERED_PROJECT_RESULT
+standard_directional_retention,63,145,Post-hoc directional retention in standard IMR90,REGISTERED_PROJECT_RESULT
+alternative_available,137,145,Candidates with alternative proteomics measurements,REGISTERED_PROJECT_RESULT
+alternative_directional_retention,72,137,Exploratory alternative-protocol direction retention,REGISTERED_PROJECT_RESULT
+both_protocols_directional_retention,52,137,Exploratory directional retention across both protocols,REGISTERED_PROJECT_RESULT
+small_effect_20pct_subset,18,52,Exploratory subset after relative small-effect exclusion,REGISTERED_PROJECT_RESULT
+alternative_exact_retention,4,137,Alternative-protocol exact numerical retention,REGISTERED_PROJECT_RESULT
+alternative_published_evidence,2,4,Protocol-dependent candidates with published statistical evidence,REGISTERED_PROJECT_RESULT
+all_protocols_published_evidence,0,,Candidates satisfying all published IMR90 evidence criteria,REGISTERED_PROJECT_RESULT
+raw_pathway_reversals,6,6,Selected pathway median reversals before centering,REGISTERED_PROJECT_RESULT
+centered_pathway_reversals,0,6,Selected pathway median reversals after centering,REGISTERED_PROJECT_RESULT
